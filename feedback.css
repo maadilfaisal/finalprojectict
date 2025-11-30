@@ -1,0 +1,52 @@
+body
+{
+    display: flex;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    align-items: center;
+    background-color: #00072D;
+}
+.feedback
+{
+    background-color:rgba(255,255,255,0.2);
+    padding: 2rem 4rem;
+    margin: 10% 0%;
+    border-radius: 2rem 0rem;
+    color: white;
+}
+div{
+    border:2px solid white ;
+    box-shadow:20px 20px rgba(0,0,0,0.2);
+
+}
+input,textarea{
+    display: flex;
+    border-radius: 0px 20px 0px 20px;
+    padding: 5px 50px;
+    border: 10px;
+    border-color: #00072D;
+    
+
+}
+button
+{
+    border-radius: 10px;
+    color: goldenrod;
+    padding: 5px 10px;
+    background-color: #00072D;
+    transition: all 0.3sec ease;
+}
+button:hover
+{
+    background-color:rgba(0,0,0,0.2);
+    padding: 6px 12px;
+}
+h3{
+    color:#00072D ;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+

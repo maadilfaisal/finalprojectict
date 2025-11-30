@@ -1,0 +1,115 @@
+body {
+    margin: 0px;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /*colomn centralization */
+    background-color: #00072D;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    .name {
+        cursor: pointer;
+        text-decoration: none;
+        color: #00072D;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 1000;
+        margin-bottom: 15px;
+        width: 140px;
+        height: 45px;
+        background-color: rgba(255, 255, 255, 0.825); /*opacity*/
+        border-radius:0px 50px 0px 50px;
+        box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.3); /*x y area*/
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+    }
+    .name:hover {
+        color: rgba(255, 255, 255);
+        padding: 2px;
+        background-image: url(indeximage.jpeg);
+    }
+
+    .card {
+        color: white;
+        border-radius: 40px;
+        width: 90%;
+        max-width: 1400px;
+        height: 80vh;
+        background-image: url(indeximage.jpeg);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        display: flex;
+        flex-direction: column;
+        padding: 20px 40px;
+        box-sizing: border-box;
+    }
+    strong
+    {
+        margin-top: 5%;
+        width: 73px;
+        padding-bottom: 3px;
+        font-weight: 1200;
+        font-size: 40px;
+    }
+    nav 
+    {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        height: 70px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-links {
+        padding: 0;
+        margin: 0;
+        display: flex;
+        list-style: none;
+        gap: 40px;
+    }
+
+    .nav-links li a {
+        text-decoration: none;
+        color: rgba(255, 255, 255, 0.8);
+        font-weight: 600; /*boldness*/
+        font-size: 1rem;
+        transition: all 0.3s ease;
+    }
+    .nav-links li a:hover {
+        color: #ffffff;
+        background-color: rgb(95, 95, 111, 0.6);
+        border-radius: 40px;
+        padding: 6px;
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+        
+    }
+    p
+    {
+        font-family: 'Times New Roman', Times, serif;
+        position: relative;
+        background-color: rgba(0, 0, 0, 0.4);
+        letter-spacing: 0.5px;
+        border-radius: 20px;
+        box-shadow: 0 0 10px rgba(240,240,240,0.2);
+        border: 2px solid rgba(240,240,240,0.6);
+        padding: 10px;
+        font-size: 20px;
+        font-weight: 200;
+        word-spacing: 3px;
+        letter-spacing: 0.5px;
+    }
